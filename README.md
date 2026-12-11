@@ -123,3 +123,5 @@ void main(void)
 
 
 # RESULT
+
+Thus, C programs for generating Triangular, Sawtooth, and Square waveforms were written, compiled, and executed on the TMS320C6745 DSP processor using CCS v4, and the outputs were verified.
